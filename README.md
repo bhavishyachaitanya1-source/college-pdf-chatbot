@@ -96,9 +96,8 @@ College-PDF-Chatbot/
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
-
-cd College-PDF-Chatbot
+git clone https://github.com/bhavishyachaitanya1-source/college-pdf-chatbot.git
+cd college-pdf-chatbot
 
 ```
 
