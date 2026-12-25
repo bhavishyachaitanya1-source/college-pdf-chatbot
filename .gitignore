@@ -1,5 +1,5 @@
-.env
-venv/
-__pycache__/
-college_vector_db/
-*.pdf
+chromadb
+pypdf
+google-genai
+python-dotenv
+tokenizers<1
